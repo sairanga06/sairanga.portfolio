@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upputholla Sai Ranga | AI/ML Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:"";
+    position:fixed;
+    width:600px;
+    height:600px;
+    background:#00f7ff;
+    filter:blur(200px);
+    top:-200px;
+    left:-200px;
+    opacity:.3;
+    animation:move 10s infinite alternate;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#8a2be2;
+    filter:blur(180px);
+    bottom:-200px;
+    right:-200px;
+    opacity:.25;
+    animation:move2 12s infinite alternate;
+}
+
+@keyframes move{
+    from{transform:translate(0,0);}
+    to{transform:translate(200px,150px);}
+}
+
+@keyframes move2{
+    from{transform:translate(0,0);}
+    to{transform:translate(-200px,-100px);}
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid rgba(255,255,255,.2);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00f7ff;
+    text-shadow:0 0 20px #00f7ff;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00f7ff;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#00f7ff;
+}
+
+.hero p{
+    font-size:22px;
+    margin:25px 0;
+    opacity:.9;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00f7ff;
+    color:black;
+    font-weight:bold;
+    border-radius:40px;
+    text-decoration:none;
+    box-shadow:0 0 30px #00f7ff;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Sections */
+section{
+    padding:120px 10%;
+}
+
+h2{
+    font-size:42px;
+    color:#00f7ff;
+    margin-bottom:30px;
+}
+
+/* Cards */
+.card{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    padding:30px;
+    border-radius:25px;
+    margin-bottom:25px;
+    transition:.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px #00f7ff;
+}
+
+/* Skills */
+.skill{
+    margin:20px 0;
+}
+
+.bar{
+    width:100%;
+    height:10px;
+    background:#222;
+    border-radius:20px;
+}
+
+.fill{
+    height:100%;
+    background:#00f7ff;
+    border-radius:20px;
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Links */
+a{
+    color:#00f7ff;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:40px;
+}
+
+/* Mobile */
+@media(max-width:700px){
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:36px;
+    }
+
+    h2{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<div class="logo">Sai Ranga</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certifications">Certificates</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div>
+<h1>Hi, I'm <span>Upputholla Sai Ranga</span></h1>
+
+<p>
+CSE (AI & ML) Student | Full Stack Python Developer | AI/ML Enthusiast
+</p>
+
+<a class="btn" href="#projects">View My Work</a>
+
+</div>
+</section>
+
+<!-- About -->
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+I am Upputholla Sai Ranga, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at Malla Reddy Institute of Technology and Sciences.
+
+I am passionate about Full Stack Python Development, Machine Learning, Data Analysis, and building intelligent applications to solve real-world problems.
+
+</div>
+
+</section>
+
+
+<!-- Skills -->
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skill">
+HTML & CSS
+<div class="bar"><div class="fill" style="width:95%"></div></div>
+</div>
+
+<div class="skill">
+JavaScript
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+Python Programming
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+Java & OOP Concepts
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+Django & Flask
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+SQL & MongoDB
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+Machine Learning & Data Analysis
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+Git & GitHub
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+</section>
+
+
+<!-- Projects -->
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>AI-Based Insurance Charge Prediction & Sentiment Analysis</h3>
+<p>
+Built an AI model to predict insurance charges and analyze user sentiments for improving e-governance services.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Chronic Kidney Disease Prediction Using Machine Learning</h3>
+<p>
+Developed a Machine Learning model using healthcare datasets to detect chronic kidney disease.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Full Stack Web Applications</h3>
+<p>
+Developed responsive websites using HTML, CSS, JavaScript, Python, Django and databases.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Certifications -->
+<section id="certifications">
+
+<h2>Certifications</h2>
+
+<div class="card">
+
+<h3>J.P. Morgan Chase Software Engineering Virtual Experience</h3>
+<a href="https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_69614199aaf8987b98a14f18_1781514939814_completion_certificate.pdf" target="_blank">
+View Certificate
+</a>
+
+<br><br>
+
+<h3>SQL and Relational Databases 101 - Cognitive Class</h3>
+<a href="https://courses.cognitiveclass.ai/certificates/ab7d0247dd5541c3a90868eddb7f15c2" target="_blank">
+View Certificate
+</a>
+
+<br><br>
+
+<h3>Python 101 for Data Science - Cognitive Class</h3>
+<a href="https://courses.cognitiveclass.ai/certificates/bba577fc331349808cce8057840cf04c" target="_blank">
+View Certificate
+</a>
+
+<br><br>
+
+<h3>Data Analysis with Python - Cognitive Class</h3>
+<a href="https://courses.cognitiveclass.ai/certificates/49f556407c2b477ca4d0caab5a60bf23" target="_blank">
+View Certificate
+</a>
+
+</div>
+
+</section>
+
+
+<!-- Contact -->
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="card">
+
+<h3>Upputholla Sai Ranga</h3>
+
+<p>
+B.Tech CSE (Artificial Intelligence & Machine Learning)<br>
+Malla Reddy Institute of Technology and Sciences
+</p>
+
+<br>
+
+<a class="btn"
+href="https://www.linkedin.com/in/sai-ranga-upputholla-2334a6264"
+target="_blank">
+Connect on LinkedIn
+</a>
+
+</div>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+© 2026 Upputholla Sai Ranga | Full Stack Python Developer | AI/ML Engineer
+</footer>
+
+</body>
+</html>
